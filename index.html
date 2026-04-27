@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Reflection Journal Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-container">
+      <section class="card">
+        <h1>AI Reflection Journal Assistant</h1>
+        <p class="subtitle">
+          Write a short reflection, then let AI summarize your thoughts and
+          suggest a small action step.
+        </p>
+
+        <label for="journalInput">Your reflection</label>
+        <textarea
+          id="journalInput"
+          placeholder="Example: Today I felt tired because I had many activities and I did not know where to start..."
+        ></textarea>
+
+        <button id="analyzeBtn">Analyze Reflection</button>
+
+        <p id="statusMessage"></p>
+
+        <section class="result-box">
+          <h2>AI Response</h2>
+          <div id="aiResult">Your AI reflection analysis will appear here.</div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
